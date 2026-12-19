@@ -88,8 +88,10 @@ def process_pdf(data: bytes) -> dict:
         warnings = []
         if scanned_pages:
             nums = ", ".join(str(p) for p in scanned_pages)
-            label = "Páginas" if len(scanned_pages) > 1 else "Página"
-            warnings.append(f"{label} {nums} requieren OCR; no se simuló su lectura.")
+            if len(scanned_pages) > 1:
+                warnings.append(f"Páginas {nums} requieren OCR; no se simuló su lectura.")
+            else:
+                warnings.append(f"Página {nums} requiere OCR; no se simuló su lectura.")
         if empty_pages:
             nums = ", ".join(str(p) for p in empty_pages)
             label = "Páginas" if len(empty_pages) > 1 else "Página"

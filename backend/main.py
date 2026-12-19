@@ -59,7 +59,8 @@ def normalize(s: str) -> str:
 STOPWORDS = {
     "quiero", "busco", "necesito", "dime", "sobre", "para", "con", "sin", "por",
     "favor", "como", "cual", "cuales", "que", "qué", "una", "uno", "unos", "unas",
-    "del", "las", "los", "the", "and", "for", "with", "what", "which", "how",
+    "del", "las", "los", "el", "la", "lo", "un", "de", "en", "su", "sus", "es",
+    "al", "the", "and", "for", "with", "what", "which", "how",
     "where", "who", "this", "that", "are", "was", "were", "hay", "tiene", "tienen",
     "puedo", "puede", "puedes", "ser", "esta", "este", "estos", "estas", "donde",
     "dónde", "cuando", "cuándo", "muy", "mas", "más", "pero", "entre", "desde",

@@ -1,3 +1,6 @@
+# Tests (fixtures PDF generados por tests/make_fixtures.py, no versionar)
+tests/fixtures/
+
 # Python / Backend
 __pycache__/
 *.py[cod]
